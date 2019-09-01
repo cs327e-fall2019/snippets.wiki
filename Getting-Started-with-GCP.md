@@ -15,16 +15,16 @@
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/three%20dots.PNG)
 
 7. Under **Settings**, you will be able to change the Project Name. Once you have changed the Project Name, click **Save**.
-8. Next, retrieve a coupon code [here](https://google.secure.force.com/GCPEDU?cid=WqT9siRYluDcL81fbfl0b7faOKJK9Sg%2Bg8RdUSgHkwqvy%2FhHO0az9vymFdO4DUve).
+8. Next, retrieve a coupon code [here](https://google.secure.force.com/GCPEDU?cid=1JfFglQzU8nT8XFyQFu06RABflq9azdJAJXj347dGIfgGN%2BH1EXVhKYqNtm%2BFE%2F2).
 9. After requesting the coupon, you will receive an email to verify your info and after verification you will receive the coupon code. **Make sure you are logged in with your gmail account (not utexas account)** and click [here](https://console.cloud.google.com/education) to activate the coupon. 
 
-**BEFORE WE GO AHEAD, CHECK AGAIN THAT YOU ARE LOGGED INTO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT TO ACTIVATE THE COUPON CODE.**
+**BEFORE GOING AHEAD, CHECK AGAIN THAT YOU ARE LOGGED INTO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.**
 
-**THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY TO RETRIEVE THE COUPON CODE BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS ABOUT THIS.**
+**THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY TO RETRIEVE THE COUPON CODE BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS.**
 
-Copy and paste the coupon code in the form and click **Accept and Continue**. This will activate the coupon and a billing account named **CS327E - Elements of Databases January 2019** will be created.
+Copy and paste the coupon code in the form and click **Accept and Continue**. This will activate the coupon and a billing account named **Elements of Databases - CS 327E** will be created.
 
-10. Now, let us connect our project to **CS327E - Elements of Databases January 2019** billing account. Click on **Billing** in the main menu.
+10. Now, let's connect our GCP Project to **Elements of Databases - CS 327E** billing account. Click on **Billing** in the main menu.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Billing.png)
 
@@ -37,16 +37,16 @@ Copy and paste the coupon code in the form and click **Accept and Continue**. Th
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/change_billing.png)
 
-14. In the dialog box, select **CS327E - Elements of Databases January 2019** from the dropdown and click on **SET ACCOUNT**.
+14. In the dialog box, select ****Elements of Databases - CS 327E** from the dropdown and click on **SET ACCOUNT**.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_billing.png)
 
-15. Next, click on the burger menu on the top left in the navigating bar and select **IAM & admin** and navigate to the **IAM** menu.
+15. Next, click on the burger menu on the top left corner, select **IAM & admin**, and navigate to the **IAM** menu.
 16. Click on **Add** to add the instructor account as an editor to your project.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20CS327E.PNG)
 
-17. Paste **cs327e.spring2019@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email ID.
+16. Paste **cs327e.fall2019@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email ID.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20role.PNG)
 
