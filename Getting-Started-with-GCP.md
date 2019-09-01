@@ -33,5 +33,5 @@ Copy and paste the coupon code in the form and click **Accept and Continue**. Th
 16. Click on **Add** to add the instructor account as an editor to your project.
 17. Enter **cs327e.fall2019@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email ID.
 18. This will give the instructors access to your project for grading purposes.
-19. Optional: you can repeat step 17 and enter your partner's gmail account, if you want to grant your partner access to your GCP project. 
+19. Repeat step 17 with your partner's gmail account in order to grant your partner access to your GCP project. 
 
