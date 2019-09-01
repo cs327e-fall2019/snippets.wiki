@@ -25,9 +25,6 @@
 Copy and paste the coupon code in the form and click **Accept and Continue**. This will activate the coupon and a billing account named **Elements of Databases - CS 327E** will be created.
 
 10. Now, let's connect our GCP Project to **Elements of Databases - CS 327E** billing account. Click on **Billing** in the main menu.
-
-![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Billing.png)
-
 11. Next, click on **My projects**.
 12. Click on the three dots next to your newly created project.
 13. Click on **Change billing account** from the menu.
