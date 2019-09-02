@@ -28,7 +28,7 @@ Copy and paste the coupon code in the form and click **Accept and Continue**. Th
 11. Next, click on **My projects**.
 12. Click on the three dots next to your newly created project.
 13. Click on **Change billing account** from the menu.
-14. In the dialog box, select ****Elements of Databases - CS 327E** from the dropdown and click on **SET ACCOUNT**.
+14. In the dialog box, select **Elements of Databases - CS 327E** from the dropdown and click on **SET ACCOUNT**.
 15. Next, click on the burger menu on the top left corner, select **IAM & admin**, and navigate to the **IAM** menu.
 16. Click on **Add** to add the instructor account as an editor to your project.
 17. Enter **cs327e.fall2019@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email ID.
