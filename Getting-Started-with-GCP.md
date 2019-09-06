@@ -1,6 +1,6 @@
 ## Registering for GCP & Creating First Project
-1. Go to [console login for GCP](https://console.cloud.google.com) and log in using your gmail account (NOT YOUR UTEXAS ACCOUNT). If you do not have a gmail account, please register for one.
-2. Once you are logged in, you will see the following. Click on **Try for Free**. (GCP gives you $300 initially as a free trial, which is for your personal use. For the purposes of this class, Google coupon codes will be provided, which can be utilized for the assignment for this class.)
+1. Go to the [GCP Console](https://console.cloud.google.com) and log in using your gmail account (NOT YOUR UTEXAS ACCOUNT). If you do not have a gmail account, please create one before proceeding further.
+2. Once logged in, you will see the following: Click on **Try for Free**. (GCP gives you $300 initially as a free trial, which is for your personal use. For the purposes of this class, Google coupon codes will be provided to cover the resources you use on GCP during the semester.)
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Google%20Try%20for%20Free.PNG)
 
@@ -15,12 +15,12 @@
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/three%20dots.PNG)
 
 7. Under **Settings**, you will be able to change the Project Name. Once you have changed the Project Name, click **Save**.
-8. Next, retrieve a coupon code [here](https://google.secure.force.com/GCPEDU?cid=1JfFglQzU8nT8XFyQFu06RABflq9azdJAJXj347dGIfgGN%2BH1EXVhKYqNtm%2BFE%2F2).
+8. Next, retrieve your coupon code [here](https://google.secure.force.com/GCPEDU?cid=1JfFglQzU8nT8XFyQFu06RABflq9azdJAJXj347dGIfgGN%2BH1EXVhKYqNtm%2BFE%2F2).
 9. After requesting the coupon, you will receive an email to verify your info and after verification you will receive the coupon code. **Make sure you are logged in with your gmail account (not utexas account)** and click [here](https://console.cloud.google.com/education) to activate the coupon. 
 
-**BEFORE GOING AHEAD, CHECK AGAIN THAT YOU ARE LOGGED INTO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.**
+**BEFORE GOING AHEAD, CHECK AGAIN THAT YOU ARE LOGGED IN TO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.**
 
-**THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY TO RETRIEVE THE COUPON CODE BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS.**
+**THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS, PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS.**
 
 Copy and paste the coupon code in the form and click **Accept and Continue**. This will activate the coupon and a billing account named **Elements of Databases - CS 327E** will be created.
 
