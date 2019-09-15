@@ -6,8 +6,6 @@
 
 3. Enter a name for your bucket, choose **Region** and choose **us-central1 (Iowa) as the location**. Then, click **Create**.
 
-![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/create_bucket_3.PNG)
-
 4. Once the bucket has been created, click on **Create Folder**. Enter a descriptive name for your dataset and click on **Create**.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/create_bucket_4.PNG)
