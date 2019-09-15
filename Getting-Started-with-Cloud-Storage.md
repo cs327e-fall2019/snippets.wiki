@@ -11,3 +11,5 @@
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/create_bucket_4.PNG)
 
 5. After the folder has been created, navigate into the folder and click on **Upload Files**, select the CSV files from you computer and click on **Upload**. You can also upload the files through the drag and drop method.
+
+
