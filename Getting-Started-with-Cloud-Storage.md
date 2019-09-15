@@ -4,9 +4,7 @@
 
 2. Once the **Storage** console opens up, click on **Create Bucket**.
 
-![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/create_bucket_2.PNG)
-
-3. Enter a name for your bucket, select **Regional** and choose **us-central**. Then, click **Create**.
+3. Enter a name for your bucket, choose **Region** and choose **us-central1 (Iowa) as the location**. Then, click **Create**.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/create_bucket_3.PNG)
 
