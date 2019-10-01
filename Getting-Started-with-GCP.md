@@ -14,7 +14,7 @@
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/three%20dots.PNG)
 
-7. Under **Settings**, you will be able to change the Project Name. Once you have changed the Project Name, click **Save**.
+7. Under **Settings**, you will be able to change the Project name. Change the Project Name to your team name. Once you have changed the Project Name, click **Save**.
 8. Next, retrieve your coupon code [here](https://google.secure.force.com/GCPEDU?cid=1JfFglQzU8nT8XFyQFu06RABflq9azdJAJXj347dGIfgGN%2BH1EXVhKYqNtm%2BFE%2F2).
 9. After requesting the coupon, you will receive an email to verify your info and after verification you will receive the coupon code. **Make sure you are logged in with your gmail account (not utexas account)** and click [here](https://console.cloud.google.com/education) to activate the coupon. 
 
