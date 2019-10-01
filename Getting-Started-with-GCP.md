@@ -5,7 +5,7 @@
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Google%20Try%20for%20Free.PNG)
 
 3. Please enter all the information in the form. (Note: Though credit/debit/bank account information is being asked for, you will not be charged when the free trial ends. This information is just being used for verification purposes.)
-4. Once you have redeemed the free credit, a GCP project will be created named **My First Project**. The name of this project will need to be changed to your team name. 
+4. Once you have redeemed the free credit, a GCP project will be created named **My First Project**. The name of this project will need to be changed to your team name (team name = repo name = GCP project). 
 5. To rename the project, change the context of your console to **My First Project**. This can be done by clicking on the dropdown menu on the top navigation bar right next to the Google Cloud Platform heading.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/First%20Project%20Heading.PNG)
