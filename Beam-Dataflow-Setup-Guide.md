@@ -51,7 +51,7 @@ This guide takes you through the steps of creating a dev environment for Apache 
      `export PS1="$ "`<br/>
      `export PROJECT_ID="<project id>"`<br/>
      `export BUCKET="gs://<bucket name>"`<br/>
-     `export GOOGLE_APPLICATION_CREDENTIALS="~/beam.json"`<br/>
+     `export GOOGLE_APPLICATION_CREDENTIALS="<home directory>/beam.json"`<br/>
    * Save and close the file<br/>
    * Run: `source .profile` on the shell<br/>
 
