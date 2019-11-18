@@ -9,18 +9,18 @@
 `$ source beam_venv_dir/bin/activate` <br/>
 `$ echo $VIRTUAL_ENV` <br/>
 
-Make sure you get this output from echo: <br/>
+* Make sure you get this output from echo: <br/>
 `/home/jupyter/beam_venv_dir` <br/>
 
-Set up Apache Beam Python. **Make sure the virtual environment is activated when you run setup.py** <br/>
+* Set up Apache Beam Python. **Make sure the virtual environment is activated when you run setup.py** <br/>
 `$ pip install apache_beam` <br/>
 
-Install a kernel for the virtual environment you've just created. **Make sure the virtual environment is activated when you do this.**  <br/>
+* Install a kernel for the virtual environment you've just created. **Make sure the virtual environment is activated when you do this.**  <br/>
 `$ python -m pip install ipykernel` <br/>
 `$ python -m ipykernel install --user --name beam_venv_kernel --display-name "Python (beam_venv)"` <br/>
 `$ jupyter kernelspec list` <br/>
 
-Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
+* Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
 
 `Available kernels: <br/>
   beam_venv_kernel    /home/jupyter/.local/share/jupyter/kernels/beam_venv_kernel <br/>
@@ -28,13 +28,13 @@ Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
   python3             /usr/local/share/jupyter/kernels/python3` <br/>
 
 
-Initialize your gcloud environment: <br/>
+* Initialize your gcloud environment: <br/>
 `$ gcloud init` <br/>
 choose 1 (to choose the default compute engine account) <br/>
 choose 1 (or enter your project_id) <br/>
 choose no to configure a default compute region <br/>
 
-Install the google cloud modules: <br/>
+* Install the required google cloud modules: <br/>
 `$ python -m pip install --upgrade apache-beam[gcp]` <br/>
 `$ python -m pip install --upgrade google-cloud-storage` <br/>
 `$ python -m pip install --upgrade google-cloud-dataflow` <br/>
