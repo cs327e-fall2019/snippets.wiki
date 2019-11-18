@@ -40,3 +40,6 @@ Install the google cloud modules: <br/>
 `$ python -m pip install --upgrade google-cloud-dataflow` <br/>
 
 Make sure you see `Successfully installed apache-beam-2.5.0` from the last command. 
+
+Create a Python `beam_venv` notebook:
+* File -> New Launcher -> Python (beam_venv) Notebook <br/>
