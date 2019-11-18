@@ -28,8 +28,11 @@ Make sure you see `beam_venv_kernel` in the list of available kernels:<br/>
   python3             /usr/local/share/jupyter/kernels/python3` <br/>
 
 
-$ gcloud init (choose 1 (default compute engine account), choose 1 (your project_id), choose n to configure a default compute region) <br/>
-$ gcloud auth login
+Initialize your gcloud environment: <br/>
+`$ gcloud init` <br/>
+choose 1 (to choose the default compute engine account) <br/>
+choose 1 (or enter your project_id) <br/>
+choose no to configure a default compute region <br/>
 
 Install the google cloud modules: <br/>
 `$ python -m pip install --upgrade apache-beam[gcp]` <br/>
