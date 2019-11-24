@@ -1,0 +1,36 @@
+### Basic Setup ###
+* Go to AI Platform and start your Python Jupyter Notebook instance. 
+* When the instance comes up, click on the OPEN JUPYTERLAB link. 
+* Open a terminal window by going to File -> New -> Terminal. 
+* At the prompt, enter these commands in order:
+
+`$ source beam_venv_dir/bin/activate`  <br/>
+`$ export AIRFLOW_HOME=/home/jupyter/airflow` <br/>
+`$ mkdir /home/jupyter/airflow/dags` <br/>
+`$ pip install apache-airflow[gcp_api]` <br/>
+`$ airflow version` <br/>
+`$ airflow initdb`  <br/>
+
+You're now done with the initial setup. 
+
+### Airflow Commands ###
+* Activate your virtual environment: `$ source beam_venv_dir/bin/activate`  <br/>
+* List your current dags: `$ airflow list_dags` <br/>
+* Test a specific task in a DAG: `$ airflow test <dag_name> <task_name> <yyyy-mm-dd>` <br/>
+
+### How to test a full DAG ###
+* On your Jupyter notebook instance: <br/>
+`source beam_venv_dir/bin/activate` <br/>
+`airflow webserver --port=8083 &` <br/>
+`airflow scheduler &` <br/>
+<br/>
+* On your laptop: <br/>
+* [Install](https://cloud.google.com/sdk/docs/downloads-interactive) Cloud SDK for your OS <br/>
+* Open a terminal window on your laptop and run: <br/>
+`gcloud init` and go through the basic setup. <br/>
+* Once the gcloud setup is complete, run: <br/>
+`export PROJECT_ID=<YOUR PROJECT>` <br/>
+`export ZONE=us-west1-b` <br/>
+`export INSTANCE_NAME=<YOUR JUPYTER NOTEBOOK INSTANCE>` <br/>
+`gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 8083:localhost:8083` <br/>
+
