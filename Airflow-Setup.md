@@ -19,18 +19,18 @@ You're now done with the initial setup.
 * Test a specific task in a DAG: `$ airflow test <dag_name> <task_name> <yyyy-mm-dd>` <br/>
 
 ### How to test a full DAG ###
-* On your Jupyter notebook instance: <br/>
+* On your Jupyter notebook instance: 
 `source beam_venv_dir/bin/activate` <br/>
 `airflow webserver --port=8083 &` <br/>
 `airflow scheduler &` <br/>
-<br/>
-* On your laptop: <br/>
-* Install the Cloud SDK for your OS. Installer [link](https://cloud.google.com/sdk/docs/downloads-interactive) <br/>
+
+* On your laptop: 
+* Install the Cloud SDK for your OS. Installer [LINK](https://cloud.google.com/sdk/docs/downloads-interactive) 
 * Open a terminal window on your laptop and run: <br/>
-`gcloud init` and go through the basic setup. <br/>
+`gcloud init` and go through the prompts. <br/>
 * Once the gcloud setup is complete, run: <br/>
 `export PROJECT_ID=<YOUR PROJECT>` <br/>
 `export ZONE=us-west1-b` <br/>
 `export INSTANCE_NAME=<YOUR JUPYTER NOTEBOOK INSTANCE>` <br/>
 `gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 8083:localhost:8083` <br/>
-
+* Open a browser and browse to [http://localhost:8083/admin/](http://localhost:8083/admin/)
