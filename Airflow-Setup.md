@@ -25,7 +25,7 @@ You're now done with the initial setup.
 `airflow scheduler &` <br/>
 <br/>
 * On your laptop: <br/>
-* [Install](https://cloud.google.com/sdk/docs/downloads-interactive) Cloud SDK for your OS <br/>
+* Install the Cloud SDK for your OS. Installer [link](https://cloud.google.com/sdk/docs/downloads-interactive) <br/>
 * Open a terminal window on your laptop and run: <br/>
 `gcloud init` and go through the basic setup. <br/>
 * Once the gcloud setup is complete, run: <br/>
