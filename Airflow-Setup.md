@@ -19,7 +19,7 @@ You're now done with the initial setup.
 * Test a specific task in a DAG: `$ airflow test <dag_name> <task_name> <yyyy-mm-dd>` <br/>
 
 ### How to test a full DAG ###
-* On your Jupyter notebook instance: 
+* On your Jupyter notebook instance: <br/>
 `source beam_venv_dir/bin/activate` <br/>
 `airflow webserver --port=8083 &` <br/>
 `airflow scheduler &` <br/>
