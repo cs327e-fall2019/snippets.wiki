@@ -8,10 +8,10 @@
 `$ export AIRFLOW_HOME=/home/jupyter/airflow` <br/>
 `$ mkdir -p /home/jupyter/airflow/dags` <br/>
 `$ pip install apache-airflow[gcp_api]` <br/>
-`$ airflow version` <br/>
 `$ airflow initdb`  <br/>
+`$ airflow version` <br/>
 
-You're now done with the initial setup. 
+You should get `Airflow v1.10.6` from the last command. You're now done with the initial setup. 
 
 ### Airflow Commands ###
 * Activate your virtual environment: `$ source beam_venv_dir/bin/activate`  <br/>
