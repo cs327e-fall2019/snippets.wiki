@@ -6,7 +6,7 @@
 
 `$ source beam_venv_dir/bin/activate`  <br/>
 `$ export AIRFLOW_HOME=/home/jupyter/airflow` <br/>
-`$ mkdir $AIRFLOW_HOME/dags` <br/>
+`$ mkdir -p /home/jupyter/airflow/dags` <br/>
 `$ pip install apache-airflow[gcp_api]` <br/>
 `$ airflow version` <br/>
 `$ airflow initdb`  <br/>
