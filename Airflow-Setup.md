@@ -25,10 +25,10 @@ You're now done with the initial setup.
 `airflow scheduler &` <br/>
 
 #### On your laptop: ####
-* Install the Cloud SDK for your OS. Installer [LINK](https://cloud.google.com/sdk/docs/downloads-interactive) 
+* Install the Cloud SDK for your OS. Use the interactive installer from [link](https://cloud.google.com/sdk/docs/downloads-interactive) 
 * Open a terminal window on your laptop and run: <br/>
 `gcloud init` and go through the prompts. <br/>
-* Once the gcloud setup is complete, run: <br/>
+* Once your gcloud setup is complete, run: <br/>
 `export PROJECT_ID=<YOUR PROJECT>` <br/>
 `export ZONE=us-west1-b` <br/>
 `export INSTANCE_NAME=<YOUR JUPYTER NOTEBOOK INSTANCE>` <br/>
