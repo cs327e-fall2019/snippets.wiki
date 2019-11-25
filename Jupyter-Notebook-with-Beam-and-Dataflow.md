@@ -12,7 +12,7 @@
 * Make sure you get this output from echo: <br/>
 `/home/jupyter/beam_venv_dir` <br/>
 
-* Set up Apache Beam Python. **Make sure the virtual environment is activated when you run install** <br/>
+* Install Apache Beam Python. **Make sure the virtual environment is activated when you run install** <br/>
 `$ pip install apache_beam` <br/>
 
 * Install a kernel for the virtual environment you've just created. **Make sure the virtual environment is activated when you do this.**  <br/>
