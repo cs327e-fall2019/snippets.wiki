@@ -19,6 +19,14 @@ You're now done with the initial setup.
 * Test a specific task in a DAG: `$ airflow test <dag_name> <task_name> <yyyy-mm-dd>` <br/>
 
 ### How to test a full DAG ###
+There are two methods of testing a full DAG: 1) from the command-line and 2) from the UI. <br/>
+#### From the command-line: ####
+#### On your Jupyter notebook instance: ####
+`source beam_venv_dir/bin/activate` <br/>
+Run DAG between start date and end date: `airflow backfill <dag_name> -s <yyyy-mm-dd> -e <yyyy-mm-dd>` <br/>
+Clear DAG runs between start date and end date: `airflow clear <dag_name> -s <yyyy-mm-dd> -e <yyyy-mm-dd>` <br/>
+
+#### From the UI: ####
 #### On your Jupyter notebook instance: ####
 `source beam_venv_dir/bin/activate` <br/>
 `airflow webserver --port=8083 &` <br/>
