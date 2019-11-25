@@ -4,7 +4,7 @@
 
 * At the prompt, enter these commands in order:
 
-`$ pip2 install --upgrade virtualenv`  <br/> 
+`$ pip2 install --user --upgrade virtualenv`  <br/> 
 `$ virtualenv -p python2 beam_venv_dir` <br/>
 `$ source beam_venv_dir/bin/activate` <br/>
 `$ echo $VIRTUAL_ENV` <br/>
