@@ -31,8 +31,8 @@
 * Initialize your gcloud environment: <br/>
 `$ gcloud init` <br/>
 choose 1 (to choose the default compute engine account) <br/>
-choose 1 (or enter your project_id) <br/>
-choose no to configure a default compute region <br/>
+choose 1 (to select your current project) <br/>
+choose n (don't configure a default compute region) <br/>
 
 * Install the required google cloud modules: <br/>
 `$ python -m pip install --upgrade apache-beam[gcp]` <br/>
