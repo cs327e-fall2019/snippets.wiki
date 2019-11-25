@@ -34,12 +34,12 @@ choose 1 (to choose the default compute engine account) <br/>
 choose 1 (to select your current project) <br/>
 choose n (don't configure a default compute region) <br/>
 
-* Install the required google cloud modules: <br/>
+* Install the required google cloud modules. **Make sure the virtual environment is activated when you do this**. <br/>
 `$ python -m pip install --upgrade apache-beam[gcp]` <br/>
 `$ python -m pip install --upgrade google-cloud-storage` <br/>
 `$ python -m pip install --upgrade google-cloud-dataflow` <br/>
 
-Make sure you see `Successfully installed apache-beam-2.5.0` from the last command. 
+Make sure you see `Successfully installed google-cloud-storage-1.23.0` from the second install and `Successfully installed apache-beam-2.5.0` from the third install. 
 
 Create a Python `beam_venv` notebook:
 * File -> New Launcher -> Python (beam_venv) Notebook <br/>
