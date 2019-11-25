@@ -15,7 +15,7 @@
 * Install Apache Beam Python. **Make sure the virtual environment is activated when you run install** <br/>
 `$ pip install apache_beam` <br/>
 
-* Install a kernel for the virtual environment you've just created. **Make sure the virtual environment is activated when you do this.**  <br/>
+* Install an ipykernel for the virtual environment you've just created. **Make sure the virtual environment is activated when you do this.**  <br/>
 `$ python -m pip install ipykernel` <br/>
 `$ python -m ipykernel install --user --name beam_venv_kernel --display-name "Python (beam_venv)"` <br/>
 `$ jupyter kernelspec list` <br/>
