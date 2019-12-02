@@ -19,20 +19,25 @@ You should get `Airflow v1.10.6` from the last command. You're now done with the
 * Test a specific task in a DAG: `$ airflow test <dag_name> <task_name> <yyyy-mm-dd>` <br/>
 
 ### How to test a full DAG ###
-There are two methods of testing a full DAG: 1) from the command-line and 2) from the UI. <br/>
+There are two methods of testing a full DAG: **1) from the command-line** and **2) from the UI**. <br/>
 #### From the command-line: ####
-#### On your Jupyter notebook instance: ####
+##### On your Jupyter notebook instance: #####
 `source beam_venv_dir/bin/activate` <br/>
 Run DAG between start date and end date: `airflow backfill <dag_name> -s <yyyy-mm-dd> -e <yyyy-mm-dd>` <br/>
 Clear DAG runs between start date and end date: `airflow clear <dag_name> -s <yyyy-mm-dd> -e <yyyy-mm-dd>` <br/>
 
 #### From the UI: ####
-#### On your Jupyter notebook instance: ####
+##### On your Jupyter notebook instance: #####
 `source beam_venv_dir/bin/activate` <br/>
 `airflow webserver --port=8083 &` <br/>
+
+From a second terminal window: <br/>
+`source beam_venv_dir/bin/activate` <br/> 
 `airflow scheduler &` <br/>
 
-#### On your laptop: ####
+The scheduler output will contain `ERROR - Cannot use more than 1 thread when using sqlite. Setting parallelism to 1`. This message is expected and can be safely ignored. <br/> 
+
+##### On your laptop: #####
 * Install the Cloud SDK for your OS. Use the interactive installer from [link](https://cloud.google.com/sdk/docs/downloads-interactive) 
 * Open a terminal window on your laptop and run: <br/>
 `gcloud init` and go through the prompts. <br/>
