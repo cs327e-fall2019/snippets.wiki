@@ -47,3 +47,5 @@ The scheduler output will contain `ERROR - Cannot use more than 1 thread when us
 `export INSTANCE_NAME=<YOUR JUPYTER NOTEBOOK INSTANCE>` <br/>
 `gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 8083:localhost:8083` <br/>
 * Open a browser and browse to [http://localhost:8083/admin/](http://localhost:8083/admin/)
+* From the DAG view of the UI, unpause the DAG you want to run by toggling the left-hand On/Off button
+* Click the Trigger DAG button (small arrow icon) from the Links section
